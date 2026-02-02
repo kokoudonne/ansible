@@ -1,0 +1,7 @@
+---
+- name: Prparer le serveur et dployer Elastic en Docker
+  hosts: SIEM
+  become: yes
+  roles:
+    - docker
+    - elasticsearch

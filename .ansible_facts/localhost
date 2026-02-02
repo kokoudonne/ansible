@@ -1,0 +1,832 @@
+{
+    "ansible_all_ipv4_addresses": [
+        "192.168.1.69"
+    ],
+    "ansible_all_ipv6_addresses": [
+        "2001:861:3245:b90:be24:11ff:fe42:ad2",
+        "fe80::be24:11ff:fe42:ad2"
+    ],
+    "ansible_apparmor": {
+        "status": "disabled"
+    },
+    "ansible_architecture": "x86_64",
+    "ansible_bios_date": "06/13/2011",
+    "ansible_bios_vendor": "Dell Inc.",
+    "ansible_bios_version": "A01",
+    "ansible_board_asset_tag": "NA",
+    "ansible_board_name": "0M5DCD",
+    "ansible_board_serial": "NA",
+    "ansible_board_vendor": "Dell Inc.",
+    "ansible_board_version": "A00",
+    "ansible_chassis_asset_tag": "NA",
+    "ansible_chassis_serial": "NA",
+    "ansible_chassis_vendor": "Dell Inc.",
+    "ansible_chassis_version": "NA",
+    "ansible_cmdline": {
+        "BOOT_IMAGE": "/boot/vmlinuz-6.8.12-15-pve",
+        "quiet": true,
+        "ro": true,
+        "root": "/dev/mapper/pve-root"
+    },
+    "ansible_date_time": {
+        "date": "2026-01-25",
+        "day": "25",
+        "epoch": "1769370849",
+        "epoch_int": "1769370849",
+        "hour": "19",
+        "iso8601": "2026-01-25T19:54:09Z",
+        "iso8601_basic": "20260125T195409746305",
+        "iso8601_basic_short": "20260125T195409",
+        "iso8601_micro": "2026-01-25T19:54:09.746305Z",
+        "minute": "54",
+        "month": "01",
+        "second": "09",
+        "time": "19:54:09",
+        "tz": "UTC",
+        "tz_dst": "UTC",
+        "tz_offset": "+0000",
+        "weekday": "Sunday",
+        "weekday_number": "0",
+        "weeknumber": "03",
+        "year": "2026"
+    },
+    "ansible_default_ipv4": {
+        "address": "192.168.1.69",
+        "alias": "eth0",
+        "broadcast": "192.168.1.255",
+        "gateway": "192.168.1.254",
+        "interface": "eth0",
+        "macaddress": "bc:24:11:42:0a:d2",
+        "mtu": 1500,
+        "netmask": "255.255.255.0",
+        "network": "192.168.1.0",
+        "prefix": "24",
+        "type": "ether"
+    },
+    "ansible_default_ipv6": {
+        "address": "2001:861:3245:b90:be24:11ff:fe42:ad2",
+        "gateway": "fe80::f24d:d4ff:fe3c:29ac",
+        "interface": "eth0",
+        "macaddress": "bc:24:11:42:0a:d2",
+        "mtu": 1500,
+        "prefix": "64",
+        "scope": "global",
+        "type": "ether"
+    },
+    "ansible_device_links": {
+        "ids": {},
+        "labels": {},
+        "masters": {
+            "dm-3": [
+                "dm-5"
+            ],
+            "dm-4": [
+                "dm-5"
+            ],
+            "dm-5": [
+                "dm-6"
+            ],
+            "sda3": [
+                "dm-1",
+                "dm-2",
+                "dm-3",
+                "dm-4"
+            ],
+            "sdb": [
+                "dm-0"
+            ]
+        },
+        "uuids": {}
+    },
+    "ansible_devices": {
+        "dm-0": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "209715200",
+            "sectorsize": "512",
+            "size": "100.00 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-1": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "8388608",
+            "sectorsize": "512",
+            "size": "4.00 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-2": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "201326592",
+            "sectorsize": "512",
+            "size": "96.00 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-3": {
+            "holders": [
+                "pve-data-tpool"
+            ],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [
+                    "dm-5"
+                ],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "10043392",
+            "sectorsize": "512",
+            "size": "4.79 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-4": {
+            "holders": [
+                "pve-data-tpool"
+            ],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [
+                    "dm-5"
+                ],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "984793088",
+            "sectorsize": "512",
+            "size": "469.59 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-5": {
+            "holders": [
+                "pve-data"
+            ],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [
+                    "dm-6"
+                ],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "984793088",
+            "sectorsize": "512",
+            "size": "469.59 GB",
+            "support_discard": "512",
+            "vendor": null,
+            "virtual": 1
+        },
+        "dm-6": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "",
+            "sectors": "984793088",
+            "sectorsize": "512",
+            "size": "469.59 GB",
+            "support_discard": "0",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop0": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "1258291200",
+            "sectorsize": "512",
+            "size": "600.00 GB",
+            "support_discard": "4096",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop1": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "1048576000",
+            "sectorsize": "512",
+            "size": "500.00 GB",
+            "support_discard": "1024",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop2": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "125829120",
+            "sectorsize": "512",
+            "size": "60.00 GB",
+            "support_discard": "4096",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop3": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "838860800",
+            "sectorsize": "512",
+            "size": "400.00 GB",
+            "support_discard": "4096",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop4": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "419430400",
+            "sectorsize": "512",
+            "size": "200.00 GB",
+            "support_discard": "4096",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop5": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "0",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "838860800",
+            "sectorsize": "512",
+            "size": "400.00 GB",
+            "support_discard": "1024",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop6": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "0",
+            "sectorsize": "512",
+            "size": "0.00 Bytes",
+            "support_discard": "512",
+            "vendor": null,
+            "virtual": 1
+        },
+        "loop7": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": null,
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "none",
+            "sectors": "0",
+            "sectorsize": "512",
+            "size": "0.00 Bytes",
+            "support_discard": "512",
+            "vendor": null,
+            "virtual": 1
+        },
+        "sda": {
+            "holders": [],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [],
+                "uuids": []
+            },
+            "model": "WDC WD6400AAKS-6",
+            "partitions": {
+                "sda1": {
+                    "holders": [],
+                    "links": {
+                        "ids": [],
+                        "labels": [],
+                        "masters": [],
+                        "uuids": []
+                    },
+                    "sectors": "2014",
+                    "sectorsize": 512,
+                    "size": "1007.00 KB",
+                    "start": "34",
+                    "uuid": null
+                },
+                "sda2": {
+                    "holders": [],
+                    "links": {
+                        "ids": [],
+                        "labels": [],
+                        "masters": [],
+                        "uuids": []
+                    },
+                    "sectors": "2097152",
+                    "sectorsize": 512,
+                    "size": "1.00 GB",
+                    "start": "2048",
+                    "uuid": null
+                },
+                "sda3": {
+                    "holders": [
+                        "pve-swap",
+                        "pve-data_tdata",
+                        "pve-root",
+                        "pve-data_tmeta"
+                    ],
+                    "links": {
+                        "ids": [],
+                        "labels": [],
+                        "masters": [
+                            "dm-1",
+                            "dm-2",
+                            "dm-3",
+                            "dm-4"
+                        ],
+                        "uuids": []
+                    },
+                    "sectors": "1248164495",
+                    "sectorsize": 512,
+                    "size": "595.17 GB",
+                    "start": "2099200",
+                    "uuid": null
+                }
+            },
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "mq-deadline",
+            "sectors": "1250263728",
+            "sectorsize": "512",
+            "size": "596.17 GB",
+            "support_discard": "512",
+            "vendor": "ATA",
+            "virtual": 1
+        },
+        "sdb": {
+            "holders": [
+                "disk250-vm--102--disk--0"
+            ],
+            "host": "",
+            "links": {
+                "ids": [],
+                "labels": [],
+                "masters": [
+                    "dm-0"
+                ],
+                "uuids": []
+            },
+            "model": "ST3250312AS",
+            "partitions": {},
+            "removable": "0",
+            "rotational": "1",
+            "sas_address": null,
+            "sas_device_handle": null,
+            "scheduler_mode": "mq-deadline",
+            "sectors": "488397168",
+            "sectorsize": "512",
+            "size": "232.89 GB",
+            "support_discard": "512",
+            "vendor": "ATA",
+            "virtual": 1
+        }
+    },
+    "ansible_distribution": "Debian",
+    "ansible_distribution_file_parsed": true,
+    "ansible_distribution_file_path": "/etc/os-release",
+    "ansible_distribution_file_variety": "Debian",
+    "ansible_distribution_major_version": "12",
+    "ansible_distribution_minor_version": "13",
+    "ansible_distribution_release": "bookworm",
+    "ansible_distribution_version": "12.13",
+    "ansible_dns": {
+        "nameservers": [
+            "192.168.1.254",
+            "192.168.1.1"
+        ],
+        "search": [
+            "kcyberland.local"
+        ]
+    },
+    "ansible_domain": "",
+    "ansible_effective_group_id": 0,
+    "ansible_effective_user_id": 0,
+    "ansible_env": {
+        "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/0/bus",
+        "HOME": "/root",
+        "LANG": "C",
+        "LC_CTYPE": "C.UTF-8",
+        "LOGNAME": "root",
+        "MOTD_SHOWN": "pam",
+        "OLDPWD": "/root",
+        "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PKG_CONFIG_PATH": "/usr/local/lib/pkgconfig:",
+        "PWD": "/etc/ansible",
+        "SHELL": "/bin/bash",
+        "SHLVL": "1",
+        "SSH_CLIENT": "192.168.1.1 51071 22",
+        "SSH_CONNECTION": "192.168.1.1 51071 192.168.1.69 22",
+        "SSH_TTY": "/dev/pts/3",
+        "TERM": "xterm",
+        "USER": "root",
+        "XDG_RUNTIME_DIR": "/run/user/0",
+        "XDG_SESSION_CLASS": "user",
+        "XDG_SESSION_ID": "1121",
+        "XDG_SESSION_TYPE": "tty",
+        "_": "/usr/bin/ansible"
+    },
+    "ansible_eth0": {
+        "active": true,
+        "device": "eth0",
+        "ipv4": {
+            "address": "192.168.1.69",
+            "broadcast": "192.168.1.255",
+            "netmask": "255.255.255.0",
+            "network": "192.168.1.0",
+            "prefix": "24"
+        },
+        "ipv6": [
+            {
+                "address": "2001:861:3245:b90:be24:11ff:fe42:ad2",
+                "prefix": "64",
+                "scope": "global"
+            },
+            {
+                "address": "fe80::be24:11ff:fe42:ad2",
+                "prefix": "64",
+                "scope": "link"
+            }
+        ],
+        "macaddress": "bc:24:11:42:0a:d2",
+        "mtu": 1500,
+        "promisc": false,
+        "speed": 10000,
+        "type": "ether"
+    },
+    "ansible_fibre_channel_wwn": [],
+    "ansible_fips": false,
+    "ansible_form_factor": "Mini Tower",
+    "ansible_fqdn": "localhost",
+    "ansible_hostname": "AUTOSRV",
+    "ansible_hostnqn": "",
+    "ansible_interfaces": [
+        "eth0",
+        "lo"
+    ],
+    "ansible_is_chroot": false,
+    "ansible_iscsi_iqn": "",
+    "ansible_kernel": "6.8.12-15-pve",
+    "ansible_kernel_version": "#1 SMP PREEMPT_DYNAMIC PMX 6.8.12-15 (2025-09-12T11:02Z)",
+    "ansible_lo": {
+        "active": true,
+        "device": "lo",
+        "ipv4": {
+            "address": "127.0.0.1",
+            "broadcast": "",
+            "netmask": "255.0.0.0",
+            "network": "127.0.0.0",
+            "prefix": "8"
+        },
+        "ipv6": [
+            {
+                "address": "::1",
+                "prefix": "128",
+                "scope": "host"
+            }
+        ],
+        "mtu": 65536,
+        "promisc": false,
+        "type": "loopback"
+    },
+    "ansible_loadavg": {
+        "15m": 0.2412109375,
+        "1m": 0.36767578125,
+        "5m": 0.2080078125
+    },
+    "ansible_local": {},
+    "ansible_lsb": {
+        "codename": "bookworm",
+        "description": "Debian GNU/Linux 12 (bookworm)",
+        "id": "Debian",
+        "major_release": "12",
+        "release": "12"
+    },
+    "ansible_lvm": "N/A",
+    "ansible_machine": "x86_64",
+    "ansible_machine_id": "097c8d27780b41babce3b2089257254d",
+    "ansible_memfree_mb": 1885,
+    "ansible_memory_mb": {
+        "nocache": {
+            "free": 2786,
+            "used": 214
+        },
+        "real": {
+            "free": 1885,
+            "total": 3000,
+            "used": 1115
+        },
+        "swap": {
+            "cached": 0,
+            "free": 3984,
+            "total": 4000,
+            "used": 16
+        }
+    },
+    "ansible_memtotal_mb": 3000,
+    "ansible_mounts": [
+        {
+            "block_available": 12714090,
+            "block_size": 4096,
+            "block_total": 51328506,
+            "block_used": 38614416,
+            "device": "/dev/loop0",
+            "fstype": "ext4",
+            "inode_available": 13015706,
+            "inode_total": 13107200,
+            "inode_used": 91494,
+            "mount": "/",
+            "options": "rw,relatime",
+            "size_available": 52076912640,
+            "size_total": 210241560576,
+            "uuid": "N/A"
+        },
+        {
+            "block_available": 69382323,
+            "block_size": 4096,
+            "block_total": 128734272,
+            "block_used": 59351949,
+            "device": "/dev/loop1",
+            "fstype": "ext4",
+            "inode_available": 32767983,
+            "inode_total": 32768000,
+            "inode_used": 17,
+            "mount": "/backup",
+            "options": "rw,relatime",
+            "size_available": 284189995008,
+            "size_total": 527295578112,
+            "uuid": "N/A"
+        }
+    ],
+    "ansible_nodename": "AUTOSRV",
+    "ansible_os_family": "Debian",
+    "ansible_pkg_mgr": "apt",
+    "ansible_proc_cmdline": {
+        "BOOT_IMAGE": "/boot/vmlinuz-6.8.12-15-pve",
+        "quiet": true,
+        "ro": true,
+        "root": "/dev/mapper/pve-root"
+    },
+    "ansible_processor": [
+        "0",
+        "GenuineIntel",
+        "Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz",
+        "1",
+        "GenuineIntel",
+        "Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz",
+        "2",
+        "GenuineIntel",
+        "Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz",
+        "3",
+        "GenuineIntel",
+        "Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz"
+    ],
+    "ansible_processor_cores": 2,
+    "ansible_processor_count": 1,
+    "ansible_processor_nproc": 4,
+    "ansible_processor_threads_per_core": 2,
+    "ansible_processor_vcpus": 4,
+    "ansible_product_name": "OptiPlex 390",
+    "ansible_product_serial": "NA",
+    "ansible_product_uuid": "NA",
+    "ansible_product_version": "01",
+    "ansible_python": {
+        "executable": "/usr/bin/python3",
+        "has_sslcontext": true,
+        "type": "cpython",
+        "version": {
+            "major": 3,
+            "micro": 2,
+            "minor": 11,
+            "releaselevel": "final",
+            "serial": 0
+        },
+        "version_info": [
+            3,
+            11,
+            2,
+            "final",
+            0
+        ]
+    },
+    "ansible_python_version": "3.11.2",
+    "ansible_real_group_id": 0,
+    "ansible_real_user_id": 0,
+    "ansible_selinux": {
+        "status": "disabled"
+    },
+    "ansible_selinux_python_present": true,
+    "ansible_service_mgr": "systemd",
+    "ansible_ssh_host_key_ecdsa_public": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDbx3OYMI37X51yAhMEULt5ngEFPVRahEfSD0g94bBl+Np9fi421oQ4XnQGNfxEMeHsEJJaqbejGw/aI16R/Nc0=",
+    "ansible_ssh_host_key_ecdsa_public_keytype": "ecdsa-sha2-nistp256",
+    "ansible_ssh_host_key_ed25519_public": "AAAAC3NzaC1lZDI1NTE5AAAAIMZeGafKfdpm06Z1KYuCp7fs0z08hlAGUa5jH5Kvovb/",
+    "ansible_ssh_host_key_ed25519_public_keytype": "ssh-ed25519",
+    "ansible_ssh_host_key_rsa_public": "AAAAB3NzaC1yc2EAAAADAQABAAABgQCtm06E/oz0S0DgCRTHEZzjFyz6O4ZmnSuOuu5XeW6JJwUBhNkO9YLZnNLxOIW3lIolZE02VecNdauhZ1kIC2MfGP1McpDxfnjLADaUruFfSoE6hH/4SrOyG+vWBuhRrNMClUGMRrbqkBjFZHBaLv7nUmIB1TG4Wv5mMbyO47W+WxfZ8jOzVlNSNGcI/jARV5lKH5bAQS/QDd4k4qZ4py0b2UXFy1YjpNGOXosu/Uvu1btF4q0C0TFimXZD3XvaKO/qg8ARLezIAx9eqcSysZEXkEF31+lNg4ZhwBCNLHC1MlYBNR86xF5Wmoab8vQus0Nob/XEYOT9xAxQ/tDZItyGMG0XhjOQn+UB0qLE1DjUEgoeCCqzPIvZzJJM9akdRZuILtoeFuOayOgL8L5O/uenqHGDClp/vM60XKLqvdJc1l9sOI3Pw5KAQAKJra8jjcExGsmk3ITgoFVSz3SkzR0F98BZoEINVZfSsx2KZdIGi3GYoY+/7+eAl1obOYPgcHk=",
+    "ansible_ssh_host_key_rsa_public_keytype": "ssh-rsa",
+    "ansible_swapfree_mb": 3984,
+    "ansible_swaptotal_mb": 4000,
+    "ansible_system": "Linux",
+    "ansible_system_capabilities": [],
+    "ansible_system_capabilities_enforced": "False",
+    "ansible_system_vendor": "Dell Inc.",
+    "ansible_uptime_seconds": 344898,
+    "ansible_user_dir": "/root",
+    "ansible_user_gecos": "root",
+    "ansible_user_gid": 0,
+    "ansible_user_id": "root",
+    "ansible_user_shell": "/bin/bash",
+    "ansible_user_uid": 0,
+    "ansible_userspace_architecture": "x86_64",
+    "ansible_userspace_bits": "64",
+    "ansible_virtualization_role": "guest",
+    "ansible_virtualization_tech_guest": [
+        "container",
+        "lxc"
+    ],
+    "ansible_virtualization_tech_host": [
+        "kvm"
+    ],
+    "ansible_virtualization_type": "lxc",
+    "gather_subset": [
+        "all"
+    ],
+    "module_setup": true
+}

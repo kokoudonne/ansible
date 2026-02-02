@@ -1,0 +1,31 @@
+---
+- name: Ajouter le depot Docker CE
+  get_url:
+    url: https://download.docker.com/linux/centos/docker-ce.repo
+    dest: /etc/yum.repos.d/docker-ce.repo
+    mode: '0644'
+
+- name: Installer Docker et ses dependances
+  dnf:
+    name:
+      - docker-ce
+      - docker-ce-cli
+      - containerd.io
+      - docker-compose-plugin
+    state: present
+
+- name: Demarrer et activer Docker
+  systemd:
+    name: docker
+    enabled: yes
+    state: started
+
+- name: Installer python3-pip
+  dnf:
+    name: python3-pip
+    state: present
+
+- name: Installer le module python docker via pip
+  pip:
+    name: docker
+    executable: pip3

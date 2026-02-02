@@ -1,0 +1,4 @@
+env: prod
+ansible_user: root
+ansible_become: true
+debug: false
